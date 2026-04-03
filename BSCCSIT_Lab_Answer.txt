@@ -1,0 +1,6 @@
+git clone https://github.com/d18738234/CSIT7th
+git switch -c BSCCSIT_Lab_Test
+git branch
+git add .
+git commit -m ""
+git push -u origin BSCCSIT_Lab_Test
